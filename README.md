@@ -3,8 +3,8 @@
 This project is a modern e-commerce web application meticulously crafted to deliver a seamless and intuitive shopping journey. Users can effortlessly browse a wide range of products, add items to their cart and manage their favorite selections.
 
 Features
-• Product Browsing: Explore a diverse catalog of products.
 
+• Product Browsing: Explore a diverse catalog of products.
 • Shopping Cart: Add, update, and remove items from your cart.
 • Favorites Management: Save products for later viewing and easy access.
 • Secure Checkout: Complete purchases with a smooth and reliable process.
@@ -12,6 +12,7 @@ Features
 • Real-time Updates: Instant synchronization of user-specific data (cart, favorites).
 
 Technologies Used
+
 This application leverages a robust and modern tech stack to ensure high performance, scalability, and an excellent developer experience.
 • Frontend Framework: React with TypeScript
 • Styling: TailwindCSS (for responsive and utility-first design)
