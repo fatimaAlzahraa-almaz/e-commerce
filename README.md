@@ -4,6 +4,7 @@ This project is a modern e-commerce web application meticulously crafted to deli
 
 Features
 • Product Browsing: Explore a diverse catalog of products.
+
 • Shopping Cart: Add, update, and remove items from your cart.
 • Favorites Management: Save products for later viewing and easy access.
 • Secure Checkout: Complete purchases with a smooth and reliable process.
