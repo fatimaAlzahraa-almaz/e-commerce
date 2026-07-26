@@ -2,6 +2,12 @@
 
 This project is a modern e-commerce web application meticulously crafted to deliver a seamless and intuitive shopping journey. Users can effortlessly browse a wide range of products, add items to their cart and manage their favorite selections.
 
+
+Live Demo:
+
+ https://e-commerce-three-tau-54.vercel.app
+
+	
 Features
 
 • Product Browsing: Explore a diverse catalog of products.
