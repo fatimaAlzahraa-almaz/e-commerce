@@ -1,60 +1,102 @@
- E-Commerce Web Application
+# GoCart E-Commerce Web App
 
-This project is a modern e-commerce web application meticulously crafted to deliver a seamless and intuitive shopping journey. Users can effortlessly browse a wide range of products, add items to their cart and manage their favorite selections.
+GoCart is a React + TypeScript e-commerce storefront focused on a smooth shopping experience.  
+Users can browse products, view product details, manage a cart and wishlist, and authenticate with Firebase.
 
+- **Live demo:** https://e-commerce-three-tau-54.vercel.app
+- **Custom domain:** https://gocartshop.me
 
-Live Demo:
+## Project overview
 
- https://e-commerce-three-tau-54.vercel.app
+This project includes:
+- Product listing and product details pages
+- Cart and wishlist management
+- Firebase-based authentication (sign in/sign up)
+- Firebase/Firestore-backed user data sync
+- Checkout and place-order flow UI
 
-	
-Features
+## Tech stack
 
-• Product Browsing: Explore a diverse catalog of products.
+- **Frontend:** React 19, TypeScript, Vite
+- **Routing:** React Router
+- **State management:** Redux Toolkit + React Redux
+- **Forms/validation:** React Hook Form, Formik, Zod
+- **Styling:** Tailwind CSS
+- **Backend services:** Firebase Auth + Firestore
 
-• Shopping Cart: Add, update, and remove items from your cart.
+## Prerequisites
 
-• Favorites Management: Save products for later viewing and easy access.
+Before running locally, make sure you have:
 
-• Secure Checkout: Complete purchases with a smooth and reliable process.
+- **Node.js** 20+ (latest LTS recommended)
+- **npm** (installed with Node.js)
+- A **Firebase project** (for auth and Firestore configuration)
 
-• User Authentication: Secure sign-up and login powered by Firebase.
+## Installation
 
-• Real-time Updates: Instant synchronization of user-specific data (cart, favorites).
+From the repository root:
 
+```bash
+npm install
+```
 
+## Configuration
 
-Technologies Used
+Create a local environment file at the project root:
 
-This application leverages a robust and modern tech stack to ensure high performance, scalability, and an excellent developer experience.
+```bash
+cp .env.example .env.local
+```
 
-• Frontend Framework: React with TypeScript
+Then set these variables in `.env.local`:
 
-• Styling: TailwindCSS (for responsive and utility-first design)
+```env
+VITE_FIREBASE_API_KEY=your_api_key
+VITE_FIREBASE_AUTH_DOMAIN=your_auth_domain
+VITE_FIREBASE_PROJECT_ID=your_project_id
+VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+VITE_MESSAGING_SENDER=your_messaging_sender_id
+VITE_APP_ID=your_app_id
+```
 
-• Navigation: React Router DOM
+> The app reads these values in `src/firebase.ts`.  
+> Variable names must match exactly, including `VITE_MESSAGING_SENDER`.
 
-• Form Management & Validation:
+## Running locally
 
-• react-hook-form
+Start the development server:
 
-• Zod (for schema validation)
+```bash
+npm run dev
+```
 
-• State Management:
+By default, Vite serves the app at `http://localhost:5173`.
 
-• React Context API (for authentication and global state)
+## Development workflow
 
-• Redux Toolkit (for complex feature-specific states)
+Useful scripts:
 
-• Data Fetching & Caching: Redux Toolkit Query (RTK Query)
+```bash
+npm run dev      # start local dev server
+npm run build    # type-check and create production build
+npm run preview  # preview production build locally
+npm run lint     # run ESLint
+```
 
-• Backend & Database:
+## Testing
 
-• Firebase Authentication
+There is currently no automated `npm test` script in this repository.  
+For now, verify changes using:
+- `npm run lint`
+- `npm run build`
+- manual testing through `npm run dev`
 
-• Firestore (NoSQL database for product and user data)
+## Deployment notes
 
-• UI Animations: Motion library
+- The project is deployed on **Vercel** (see live demo link above).
+- Ensure all required `VITE_*` Firebase variables are configured in the deployment environment.
+- `CNAME` is configured for `gocartshop.me`.
 
+## Additional setup guide
 
-
+For a quick onboarding checklist, see [SETUP.md](./SETUP.md).
